@@ -3,7 +3,7 @@
  "package": "junitparser",
  "version": "1.0.0",
  "title": "مكتبة junitparser للغة APL",
- "description": "مكتبة junitparser للغة APL. كلمات عربية للغة APL تلف حزمة junitparser.",
+ "description": "معالجة ملفات نتائج JUnit بأسماء عربية: إضافة مجموعات الاختبار وكتابتها.",
  "entry": "junitparser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
