@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة junitparser للغة APL
 
 مكتبة junitparser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `junitparser`.
